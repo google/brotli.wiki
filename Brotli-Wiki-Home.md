@@ -1,2 +1,2 @@
 Links:
- * Fetch Specification
+ * [Fetch Specification](Fetch-Specification)
