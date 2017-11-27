@@ -1,4 +1,4 @@
-[DRAFT]
+> DRAFT. Feel free to add inline comments, like this.
 
 Introduction:
 
