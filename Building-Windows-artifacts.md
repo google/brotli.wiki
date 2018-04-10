@@ -38,10 +38,10 @@ function create_artifact {
   make
   advzip -a4 -i 1 brotli.zip \
    brotli.exe
-  cp -f brotli.zip /out/brotli-${BROTLI_TAG}-${BROTLI_TOOLCHAIN}.zip
+  cp -f brotli.zip /out/brotli-${BROTLI_TAG}-win_${BROTLI_TOOLCHAIN}.zip
   advzip -a4 -i 1 brotli_dll.zip \
    libbrotlicommon.dll libbrotlidec.dll libbrotlienc.dll
-  cp -f brotli_dll.zip /out/brotli_dll-${BROTLI_TAG}-${BROTLI_TOOLCHAIN}.zip
+  cp -f brotli_dll.zip /out/brotli_dll-${BROTLI_TAG}-win_${BROTLI_TOOLCHAIN}.zip
   cd ..
 EOF
 }
