@@ -68,7 +68,7 @@ docker run -it -v `pwd`/out:/out debian:testing /bin/bash -c \
 ## Output
 
 Compressed artifacts will be placed in `out` subfolder:
- * `brotli-vX.Y.Z-i686.zip`
- * `brotli-vX.Y.Z-x86_64.zip`
- * `brotli_dll-vX.Y.Z-i686.zip`
- * `brotli_dll-vX.Y.Z-x86_64.zip`
+ * `brotli-vX.Y.Z-win_i686.zip`
+ * `brotli-vX.Y.Z-win_x86_64.zip`
+ * `brotli_dll-vX.Y.Z-win_i686.zip`
+ * `brotli_dll-vX.Y.Z-win_x86_64.zip`
