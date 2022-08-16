@@ -2,7 +2,7 @@
 
 Introduction:
 
-This document is a draft proposal for Shard Brotli dictionaries in the fetch spec
+This document is a draft proposal for Shared Brotli dictionaries in the fetch spec
 (https://fetch.spec.whatwg.org/).
 
 The goal is to add support for custom dictionaries for Brotli. A dictionary is used
